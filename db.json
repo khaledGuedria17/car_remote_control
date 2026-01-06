@@ -1,0 +1,10 @@
+{
+	"last_update" : "05/01/2026",
+	"vehicule_data" : {
+		"name": "Sonas Dong PHEV",
+		"milage": 4980,
+		"average" : 4.8,
+		"battery" : 89,
+		"fuel" : 24
+	}
+}
